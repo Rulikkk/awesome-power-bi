@@ -166,3 +166,4 @@ This section contains tutorials about _using Power BI_. If You are looking for d
 
 * [Power BI Tips and Tricks](https://powerbi.tips) — A large collection of articles about Power BI, DAX queries, visuals, etc.
 * [Guy in a Cube](https://guyinacube.com) — Tips & tricks, training, and roundups for Power BI and more!
+* [DAXLens](https://daxlens.qthink.ai/playground) — Free in-browser DAX sandbox, visual Filter Context debugger, and interactive hands-on drills (runs locally in the browser on Mac & Windows).
